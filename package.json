@@ -1,6 +1,6 @@
 {
 	"name": "n8n-nodes-hres",
-	"version": "0.1.0",
+	"version": "0.1.1",
 	"description": "n8n node for the HRES API: remove the background of a photo or put a product on pure white. A drop-in replacement for the remove.bg API (same requests, same X-Api-Key header).",
 	"license": "MIT",
 	"homepage": "https://hresyurii.com/en/remove-bg-n8n/",
