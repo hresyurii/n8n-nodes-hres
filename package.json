@@ -1,0 +1,63 @@
+{
+	"name": "n8n-nodes-hres",
+	"version": "0.1.0",
+	"description": "n8n node for the HRES API: remove the background of a photo or put a product on pure white. A drop-in replacement for the remove.bg API (same requests, same X-Api-Key header).",
+	"license": "MIT",
+	"homepage": "https://hresyurii.com/en/remove-bg-n8n/",
+	"keywords": [
+		"n8n-community-node-package",
+		"n8n",
+		"hres",
+		"background removal",
+		"remove background",
+		"white background",
+		"product photos",
+		"remove.bg alternative"
+	],
+	"author": {
+		"name": "HRES",
+		"email": "support@hresyurii.com"
+	},
+	"repository": {
+		"type": "git",
+		"url": "git+https://github.com/hresyurii/n8n-nodes-hres.git"
+	},
+	"bugs": {
+		"url": "https://github.com/hresyurii/n8n-nodes-hres/issues",
+		"email": "support@hresyurii.com"
+	},
+	"scripts": {
+		"build": "n8n-node build",
+		"build:watch": "tsc --watch",
+		"dev": "n8n-node dev",
+		"lint": "n8n-node lint",
+		"lint:fix": "n8n-node lint --fix",
+		"release": "n8n-node release",
+		"prepublishOnly": "n8n-node prerelease"
+	},
+	"files": [
+		"dist",
+		"!dist/tsconfig.tsbuildinfo"
+	],
+	"n8n": {
+		"n8nNodesApiVersion": 1,
+		"strict": true,
+		"credentials": [
+			"dist/credentials/HresApi.credentials.js"
+		],
+		"nodes": [
+			"dist/nodes/Hres/Hres.node.js"
+		]
+	},
+	"devDependencies": {
+		"@n8n/node-cli": "1.5.4",
+		"@types/node": "24.10.1",
+		"eslint": "9.39.4",
+		"prettier": "3.8.3",
+		"release-it": "21.2.0",
+		"typescript": "5.9.3"
+	},
+	"peerDependencies": {
+		"n8n-workflow": "*"
+	}
+}

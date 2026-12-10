@@ -1,0 +1,18 @@
+{
+	"node": "n8n-nodes-hres.hres",
+	"nodeVersion": "1.0",
+	"codexVersion": "1.0",
+	"categories": ["Marketing & Content", "Utility"],
+	"resources": {
+		"credentialDocumentation": [
+			{
+				"url": "https://github.com/hresyurii/n8n-nodes-hres?tab=readme-ov-file#credentials"
+			}
+		],
+		"primaryDocumentation": [
+			{
+				"url": "https://github.com/hresyurii/n8n-nodes-hres?tab=readme-ov-file"
+			}
+		]
+	}
+}
